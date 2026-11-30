@@ -1,0 +1,36 @@
+{
+  "name": "Ö3-Namensalarm",
+  "identifier": "at.o3alarm.source",
+  "subtitle": "Lokaler Ö3-Livestream-Namensalarm für iPadOS (WhisperKit / Neural Engine)",
+  "sourceURL": "https://raw.githubusercontent.com/itscark/o3-namensalarm-altstore/main/altstore-source.json",
+  "iconURL": "https://raw.githubusercontent.com/itscark/o3-namensalarm-altstore/main/icon.png",
+  "tintColor": "#C8102E",
+  "apps": [
+    {
+      "name": "Ö3-Namensalarm",
+      "bundleIdentifier": "at.o3alarm.namensalarm",
+      "developerName": "itscark",
+      "subtitle": "Ö3-Livestream lokal auf dem iPad transkribieren & per ntfy warnen",
+      "localizedDescription": "Hört während der Spielzeiten den Ö3-Livestream mit, transkribiert komplett lokal auf der Apple Neural Engine (WhisperKit) und schickt bei Namens-Treffern sofort einen ntfy-Push inkl. 45-s-Audio-Clip.",
+      "iconURL": "https://raw.githubusercontent.com/itscark/o3-namensalarm-altstore/main/icon.png",
+      "tintColor": "#C8102E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-11-30T19:12:08Z",
+          "localizedDescription": "Ö3-Namensalarm v1.0.7 (Build 7)",
+          "downloadURL": "https://github.com/itscark/o3-namensalarm-altstore/releases/download/v1.0.7/O3Namensalarm.ipa",
+          "size": 5013819,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
