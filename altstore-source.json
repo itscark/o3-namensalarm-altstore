@@ -17,6 +17,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.9",
+          "buildVersion": "9",
+          "date": "2026-11-30T19:34:23Z",
+          "localizedDescription": "Ö3-Namensalarm v1.0.9 (Build 9)",
+          "downloadURL": "https://github.com/itscark/o3-namensalarm-altstore/releases/download/v1.0.9/O3Namensalarm.ipa",
+          "size": 5038843,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.8",
           "buildVersion": "8",
           "date": "2026-11-30T19:30:45Z",
