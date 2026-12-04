@@ -17,6 +17,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "34",
+          "date": "2026-12-04T07:29:13Z",
+          "localizedDescription": "## [2.0.0](https://github.com/itscark/o3-namensalarm/compare/v1.0.11...v2.0.0) (2026-12-04)\n\n\n### ⚠ BREAKING CHANGES\n\n* flatten iOS app to repo root and remove legacy Docker backend\n\n### Features\n\n* **engine:** offload chunk processing from MainActor, add self-healing, live reload, and local alerts ([e88874d](https://github.com/itscark/o3-namensalarm/commit/e88874dd493dc0e9bf97d61ff1927eb684b8020f))\n* **ui:** add wake-on-hit banner with 15s clip jump, OLED status dot, and compact layout ([30a5a76](https://github.com/itscark/o3-namensalarm/commit/30a5a769b2d4d22c601ded6bb8bdb3ab8679d60c))\n\n\n### Bug Fixes\n\n* **review:** resolve concurrency, fallback reconnect, and Release Please bootstrap edge cases ([099d770](https://github.com/itscark/o3-namensalarm/commit/099d770965ec421a9df7b8b89b5679946dd32586))\n\n\n### Performance Improvements\n\n* **core:** fix 2-pass hotword verification and optimize RingBuffer, DSP, and matcher ([ee59b10](https://github.com/itscark/o3-namensalarm/commit/ee59b1006e6db0386075e4be2794913fb782fcf3))\n\n\n### Code Refactoring\n\n* flatten iOS app to repo root and remove legacy Docker backend ([1025da3](https://github.com/itscark/o3-namensalarm/commit/1025da3f0dee47469773c062f6be3accaf58f3e4))",
+          "downloadURL": "https://github.com/itscark/o3-namensalarm-altstore/releases/download/v2.0.0/O3Namensalarm.ipa",
+          "size": 5157152,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.11",
           "buildVersion": "11",
           "date": "2026-11-30T20:06:13Z",
